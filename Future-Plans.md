@@ -36,11 +36,10 @@ These are what I'm thinking to implement in near future.
   - [ ] format; RGB, YUV
 
 # Histogram
-- [ ] implement histogram source
 - [ ] features from [FFmpeg](https://ffmpeg.org/ffmpeg-filters.html#histogram)
   - [ ] level-heights
   - [ ] scale-heights
-  - [ ] display-mode; stack, parade, overlay
+  - [x] display-mode; stack, parade, overlay
   - [ ] level-mode; linear, logarithmic
   - [ ] components
   - [ ] fgopacity
