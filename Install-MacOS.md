@@ -14,7 +14,7 @@ Once you copied `obs-color-monitor`, the directory structure will be as below.
 <p align='center'><img width="33%" src='images/obs-plugin-dir.png'/></p>
 
 # Terminal installation from ZIP package
-Type these commands.
+Type these commands on Terminal.
 ```
 sudo mkdir -p '/Library/Application Support/obs-studio/plugins'
 cd '/Library/Application Support/obs-studio/plugins'

@@ -27,7 +27,7 @@ These are what I'm thinking to implement in near future.
   - [ ] components
   - [ ] envelope
   - [ ] filter
-  - [ ] graticule
+  - [x] graticule
   - [ ] graticule-flags
   - [ ] opacity
   - [ ] scale; digital, millivolts, ire
@@ -40,7 +40,7 @@ These are what I'm thinking to implement in near future.
   - [ ] level-heights
   - [ ] scale-heights
   - [x] display-mode; stack, parade, overlay
-  - [ ] level-mode; linear, logarithmic
+  - [x] level-mode; linear, logarithmic
   - [ ] components
   - [ ] fgopacity
   - [ ] bgopacity
