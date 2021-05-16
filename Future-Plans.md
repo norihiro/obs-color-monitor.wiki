@@ -3,6 +3,7 @@ These are what I'm thinking to implement in near future.
 # Common
 - [ ] select program and preview as a source
 - [ ] multi-threading to avoid dropping frames
+- [ ] dock to show all of them easily
 
 # Vectorscope
 - [ ] features from [FFmpeg](https://ffmpeg.org/ffmpeg-filters.html#vectorscope)
@@ -16,7 +17,8 @@ These are what I'm thinking to implement in near future.
   - [ ] thresholds
   - [x] colorspace
   - [ ] tint
-- [ ] skin color line
+- [x] skin color line
+- [ ] use effect to convert to YUV for performance
 
 # Waveform
 - [ ] features from [FFmpeg](https://ffmpeg.org/ffmpeg-filters.html#waveform)

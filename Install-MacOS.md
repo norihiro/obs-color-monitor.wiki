@@ -1,6 +1,13 @@
 # Introduction
 This page describes the install procedure step-by-step.
 
+# GUI installation from DMG package
+
+1. Download and open the dmg package. A window with two icons will appear.
+1. Drag and drop `obs-color-monitor` into `plugins` displayed the window.
+
+Note that if you never installed other plugins, you need to create a directory `/Library/Application Support/obs-studio/plugins` before this step.
+
 # GUI installation from ZIP package
 
 1. Download and open the zip package on a Finder.
