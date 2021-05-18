@@ -1,9 +1,11 @@
 These are what I'm thinking to implement in near future.
 
 # Common
-- [ ] select program and preview as a source
+- [x] select program and preview as a source
 - [ ] multi-threading to avoid dropping frames
 - [ ] dock to show all of them easily
+- [ ] select area by mouse
+- [ ] scale filter
 
 # Vectorscope
 - [ ] features from [FFmpeg](https://ffmpeg.org/ffmpeg-filters.html#vectorscope)
@@ -17,14 +19,14 @@ These are what I'm thinking to implement in near future.
   - [ ] thresholds
   - [x] colorspace
   - [ ] tint
-- [x] skin color line
+- [x] skin tone line
 - [ ] use effect to convert to YUV for performance
 
 # Waveform
 - [ ] features from [FFmpeg](https://ffmpeg.org/ffmpeg-filters.html#waveform)
   - [ ] mode; row, column
   - [x] intensity
-  - [ ] mirror
+  - [x] mirror (Scene item can be flipped.)
   - [x] display; overlay, stack, parade.
   - [ ] components
   - [ ] envelope
@@ -39,7 +41,7 @@ These are what I'm thinking to implement in near future.
 
 # Histogram
 - [ ] features from [FFmpeg](https://ffmpeg.org/ffmpeg-filters.html#histogram)
-  - [ ] level-heights
+  - [x] level-heights
   - [ ] scale-heights
   - [x] display-mode; stack, parade, overlay
   - [x] level-mode; linear, logarithmic
