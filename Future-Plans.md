@@ -2,7 +2,7 @@ These are what I'm thinking to implement in near future.
 
 # Common
 - [x] select program and preview as a source
-- [ ] multi-threading to avoid dropping frames
+- [ ] multi-threading to avoid dropping frames or interleave frame to process and scatter the steps of calculation to frames.
 - [ ] dock to show all of them easily
 - [ ] select area by mouse
 - [ ] scale filter
@@ -20,7 +20,7 @@ These are what I'm thinking to implement in near future.
   - [x] colorspace
   - [ ] tint
 - [x] skin tone line
-- [ ] use effect to convert to YUV for performance
+- [x] use effect to convert to YUV for performance
 
 # Waveform
 - [ ] features from [FFmpeg](https://ffmpeg.org/ffmpeg-filters.html#waveform)
