@@ -1,6 +1,11 @@
 # Introduction
 This page describes the install procedure step-by-step.
 
+# Contents
+- [GUI installation from DMG](#gui-installation-from-dmg-package)
+- [GUI installation from ZIP](#gui-installation-from-zip-package)
+- [CUI installation from ZIP](#terminal-installation-from-zip-package)
+
 # GUI installation from DMG package
 
 1. Download and open the dmg package. A window with two icons will appear.
