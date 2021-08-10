@@ -29,7 +29,7 @@ These are what I'm thinking to implement in near future.
   - [x] intensity
   - [x] mirror (Scene item can be flipped.)
   - [x] display; overlay, stack, parade.
-  - [ ] components
+  - [x] components
   - [ ] envelope
   - [ ] filter
   - [x] graticule
@@ -38,7 +38,7 @@ These are what I'm thinking to implement in near future.
   - [ ] scale; digital, millivolts, ire
   - [ ] bgopacity
   - [ ] tint
-  - [ ] format; RGB, YUV
+  - [x] format; RGB, YUV
 
 # Histogram
 - [ ] features from [FFmpeg](https://ffmpeg.org/ffmpeg-filters.html#histogram)
