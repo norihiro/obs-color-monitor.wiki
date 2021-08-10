@@ -21,6 +21,7 @@ These are what I'm thinking to implement in near future.
   - [ ] tint
 - [x] skin tone line
 - [x] use effect to convert to YUV for performance
+- [ ] zoom (like Kdenlive)
 
 # Waveform
 - [ ] features from [FFmpeg](https://ffmpeg.org/ffmpeg-filters.html#waveform)
@@ -49,3 +50,6 @@ These are what I'm thinking to implement in near future.
   - [ ] fgopacity
   - [ ] bgopacity
 
+# Others
+- [ ] Zebra
+- [ ] False color
