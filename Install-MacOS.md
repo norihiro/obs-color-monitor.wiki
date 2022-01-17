@@ -30,5 +30,5 @@ Type these commands on Terminal.
 ```
 sudo mkdir -p '/Library/Application Support/obs-studio/plugins'
 cd '/Library/Application Support/obs-studio/plugins'
-unzip ~/Downloads/obs-color-monitor-0.1.5-macos.zip
+sudo unzip ~/Downloads/obs-color-monitor-0.1.5-macos.zip
 ```
