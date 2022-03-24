@@ -51,5 +51,5 @@ These are what I'm thinking to implement in near future.
   - [ ] bgopacity
 
 # Others
-- [ ] Zebra
-- [ ] False color
+- [x] Zebra
+- [x] False color
