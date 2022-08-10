@@ -8,7 +8,3 @@ This page describes the install procedure of Windows ZIP package.
    <p align='center'><a href='images/install-win-goto-obsstudio-edit.png'><img width="66%" src='images/install-win-goto-obsstudio-edit.png'/></a></p>
 1. Open the ZIP file and select all folders in the ZIP file. Then, drag and drop them into the `obs-studio` folder.
    <p align='center'><a href='images/install-win-drag-edit.png'><img width="66%" src='images/install-win-drag-edit.png'/></a></p>
-
-# Assumptions
-1. Above steps assume your OBS Studio is installed under `C:\Program Files\obs-studio`.
-   <p align='center'><a href='images/install-win-obsstudio.png'><img width="33%" src='images/install-win-obsstudio.png'/></a></p>
