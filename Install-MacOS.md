@@ -4,7 +4,7 @@ This page describes the install procedure step-by-step.
 # Contents
 - [GUI installation from PKG](#gui-installation-from-pkg-package)
 - [GUI installation from ZIP](#gui-installation-from-zip-package)
-- [CUI installation from ZIP for current user](#terminal-installation-from-zip-package)
+- [CUI installation from ZIP](#terminal-installation-from-zip-package)
 
 # GUI installation from package
 
@@ -23,9 +23,9 @@ This page describes the install procedure step-by-step.
 1. Drag and drop `obs-color-monitor.plugin` in the 1st window into `plugins`.
 
 # Terminal installation from ZIP package
-Type these commands on Terminal.
+Type these commands on Terminal. (At the 3rd line, you need to adjust the file name for the latest release file.)
 ```
 mkdir -p ~/Library/Application\ Support/obs-studio/plugins
 cd ~/Library/Application\ Support/obs-studio/plugins
-unzip ~/Downloads/obs-color-monitor-0.1.5-macos.zip
+unzip ~/Downloads/obs-color-monitor-0.6.1-obs28-macos-universal.zip
 ```
