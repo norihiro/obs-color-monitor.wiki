@@ -9,7 +9,7 @@ These are what I'm thinking to implement in near future.
 
 # Vectorscope
 - [ ] features from [FFmpeg](https://ffmpeg.org/ffmpeg-filters.html#vectorscope)
-  - [ ] mode; gray, color, etc.
+  - [x] mode; gray, color, etc.
   - [x] intensity
   - [ ] envelope
   - [ ] graticule (On/off is implemented but color has not been configurable yet.)
@@ -21,11 +21,11 @@ These are what I'm thinking to implement in near future.
   - [ ] tint
 - [x] skin tone line
 - [x] use effect to convert to YUV for performance
-- [ ] zoom (like Kdenlive)
+- [x] zoom (like Kdenlive)
 
 # Waveform
 - [ ] features from [FFmpeg](https://ffmpeg.org/ffmpeg-filters.html#waveform)
-  - [ ] mode; row, column
+  - [x] mode; row, column
   - [x] intensity
   - [x] mirror (Scene item can be flipped.)
   - [x] display; overlay, stack, parade.
