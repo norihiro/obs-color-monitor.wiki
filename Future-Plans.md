@@ -2,7 +2,7 @@ These are what I'm thinking to implement in near future.
 
 # Common
 - [x] select program and preview as a source
-- [ ] multi-threading to avoid dropping frames or interleave frame to process and scatter the steps of calculation to frames.
+- [x] multi-threading to avoid dropping frames or interleave frame to process and scatter the steps of calculation to frames.
 - [x] dock to show all of them easily
 - [x] select area by mouse
 - [ ] scale filter
