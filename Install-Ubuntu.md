@@ -2,22 +2,23 @@ This page describes how to install the plugin on Ubuntu.
 
 ## Compile from the source
 
-### Clone from git
+Step 1: Clone from git
+This is the common step for everyone who wants to build from the source.
 ```sh
 git clone https://github.com/norihiro/obs-color-monitor.git -b 0.9.3
-```
-
-### Build and install for all users
-```sh
 cd obs-color-monitor
-sudocmake -S . -B build -DCMAKE_INSTALL_PREFIX=/usr -DLINUX_PORTABLE=OFF
+```
+There are several options depending on how you want to install.
+
+Step 2.A: Build and install for all users
+```sh
+cmake -S . -B build -DCMAKE_INSTALL_PREFIX=/usr -DLINUX_PORTABLE=OFF
 cmake --build build
 sudo cmake --install build
 ```
 
-### Build a DEB package and install it
+Step 2.B: Build a DEB package and install it
 ```sh
-cd obs-color-monitor
 cmake -S . -B build -DCMAKE_INSTALL_PREFIX=/usr -DLINUX_PORTABLE=OFF
 cmake --build build
 (cd build && make package)
@@ -25,7 +26,7 @@ cp build/obs-color-monitor-0.9.3-linux-x86_64.deb /tmp
 sudo apt install /tmp/obs-color-monitor-0.9.3-linux-x86_64.deb
 ```
 
-### Build for current user
+Step 2.C: Build for current user
 ```sh
 cd obs-color-monitor
 cmake -S . -B build -DCMAKE_INSTALL_PREFIX=$HOME/.config/obs-studio -DLINUX_PORTABLE=ON
@@ -39,6 +40,7 @@ mv $HOME/.config/obs-studio/data/obs-plugins/obs-color-monitor/* $HOME/.config/o
 ```
 
 ## Use a PPA
+Instead of building from the source, you may install from my PPA.
 ```sh
 sudo add-apt-repository ppa:norihiro/plugins-for-obs-studio
 sudo apt update
